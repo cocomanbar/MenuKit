@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES" initialViewController="5SK-4A-Tct">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="ufC-wZ-h7g">
+            <objects>
+                <viewController id="vXZ-lx-hvc" customClass="ViewController" customModule="MenuKit_Example" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="jyV-Pf-zRb"/>
+                        <viewControllerLayoutGuide type="bottom" id="2fi-mo-0CV"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="kh9-bI-dsS">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="fnO-8I-Yxw">
+                                <rect key="frame" x="284" y="74" width="75" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Button"/>
+                                <connections>
+                                    <action selector="onTopRight:" destination="vXZ-lx-hvc" eventType="touchUpInside" id="cUS-b2-Vfi"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Kwt-1H-N59">
+                                <rect key="frame" x="16" y="74" width="75" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Button"/>
+                                <connections>
+                                    <action selector="onTopLeft:" destination="vXZ-lx-hvc" eventType="touchUpInside" id="9LY-YC-VMs"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="SST-GO-ma3">
+                                <rect key="frame" x="300" y="582" width="75" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Button"/>
+                                <connections>
+                                    <action selector="onBottomRight:" destination="vXZ-lx-hvc" eventType="touchUpInside" id="Ce0-it-Gd3"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="rwm-UB-MdY">
+                                <rect key="frame" x="16" y="582" width="75" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Button"/>
+                                <connections>
+                                    <action selector="onBottomLeft:" destination="vXZ-lx-hvc" eventType="touchUpInside" id="eYT-Q9-Sl2"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="54T-Ph-Dib">
+                                <rect key="frame" x="150" y="316" width="75" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Button"/>
+                                <connections>
+                                    <action selector="onCenter:" destination="vXZ-lx-hvc" eventType="touchUpInside" id="RBl-Ya-rWO"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="fnO-8I-Yxw" firstAttribute="top" secondItem="jyV-Pf-zRb" secondAttribute="bottom" id="4BZ-T6-K6c"/>
+                            <constraint firstItem="2fi-mo-0CV" firstAttribute="top" secondItem="SST-GO-ma3" secondAttribute="bottom" constant="50" id="CHq-KX-R4J"/>
+                            <constraint firstItem="Kwt-1H-N59" firstAttribute="leading" secondItem="kh9-bI-dsS" secondAttribute="leading" constant="16" id="PKW-E6-0kM"/>
+                            <constraint firstItem="Kwt-1H-N59" firstAttribute="top" secondItem="jyV-Pf-zRb" secondAttribute="bottom" id="QZQ-ly-C4l"/>
+                            <constraint firstItem="rwm-UB-MdY" firstAttribute="leading" secondItem="kh9-bI-dsS" secondAttribute="leading" constant="16" id="QeF-6q-AwF"/>
+                            <constraint firstItem="54T-Ph-Dib" firstAttribute="centerY" secondItem="kh9-bI-dsS" secondAttribute="centerY" id="WNF-PT-hKP"/>
+                            <constraint firstItem="2fi-mo-0CV" firstAttribute="top" secondItem="rwm-UB-MdY" secondAttribute="bottom" constant="50" id="bwN-Iq-6Vp"/>
+                            <constraint firstAttribute="trailing" secondItem="SST-GO-ma3" secondAttribute="trailing" id="ki0-Zv-IKO"/>
+                            <constraint firstItem="54T-Ph-Dib" firstAttribute="centerX" secondItem="kh9-bI-dsS" secondAttribute="centerX" id="lOh-J2-20p"/>
+                            <constraint firstAttribute="trailing" secondItem="fnO-8I-Yxw" secondAttribute="trailing" constant="16" id="mYj-jq-589"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="ZNk-cr-zfa"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="x5A-6p-PRh" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="858" y="36"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="daB-Ig-tBD">
+            <objects>
+                <navigationController id="5SK-4A-Tct" sceneMemberID="viewController">
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="fmX-xl-Nnk">
+                        <rect key="frame" x="0.0" y="20" width="375" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="vXZ-lx-hvc" kind="relationship" relationship="rootViewController" id="pFT-qu-4fc"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="HwZ-Wr-TN1" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="65" y="36"/>
+        </scene>
+    </scenes>
+</document>

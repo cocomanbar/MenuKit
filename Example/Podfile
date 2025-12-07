@@ -1,0 +1,12 @@
+platform :ios, '15.0'
+
+target 'MenuKit_Example' do
+  pod 'MenuKit', :path => '../'
+  pod 'SnapKit', '5.7.1'
+  
+  target 'MenuKit_Tests' do
+    inherit! :search_paths
+
+    
+  end
+end
